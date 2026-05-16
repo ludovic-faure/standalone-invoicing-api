@@ -1,0 +1,14 @@
+[
+  { "id": 1,  "label": "Bottled water 1.5L",                "type": "FOOD",       "imported": false, "netPrice": 1.20  },
+  { "id": 2,  "label": "Aspirin 500mg (20 tablets)",        "type": "MEDICATION", "imported": false, "netPrice": 4.00  },
+  { "id": 3,  "label": "Le Petit Prince (paperback)",       "type": "BOOK",       "imported": false, "netPrice": 9.50  },
+  { "id": 4,  "label": "Belgian dark chocolate bar",        "type": "FOOD",       "imported": true,  "netPrice": 19.00 },
+  { "id": 5,  "label": "Mediterranean Cookbook",            "type": "BOOK",       "imported": false, "netPrice": 9.90  },
+  { "id": 6,  "label": "French press coffee maker",         "type": "OTHER",      "imported": false, "netPrice": 5.00  },
+  { "id": 7,  "label": "Ceramic mug, white",                "type": "OTHER",      "imported": false, "netPrice": 5.05  },
+  { "id": 8,  "label": "Travel notebook A5",                "type": "OTHER",      "imported": false, "netPrice": 5.10  },
+  { "id": 9,  "label": "Imported herbal syrup",             "type": "MEDICATION", "imported": true,  "netPrice": 19.80 },
+  { "id": 10, "label": "Imported Scotch whisky 700ml",      "type": "OTHER",      "imported": true,  "netPrice": 20.00 },
+  { "id": 11, "label": "Imported English novel (hardback)", "type": "BOOK",       "imported": true,  "netPrice": 20.20 },
+  { "id": 12, "label": "Imported perfume 50ml",             "type": "OTHER",      "imported": true,  "netPrice": 20.40 }
+]
